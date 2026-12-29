@@ -22,8 +22,6 @@ Then open http://localhost:8000
 - `js/audio.js`, `music/`, `voice/`: sound. Browsers load the small `.ogg` files; the `.mp3` files are only a fallback for older browsers
 - `js/game.js`: menus, camera and the race itself
 
-The website copy is in `/opt/personal-site/site/midnight-drift` on the web container (105). When a script changes, raise the `?v=` number in `index.html` so browsers fetch the new one.
-
 ## Credits
 
 - Car bodies based on Car Concept by Eric Chadwick, (c) 2024 Darmstadt Graphics Group, CC BY 4.0, reshaped
